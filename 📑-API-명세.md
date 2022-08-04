@@ -56,11 +56,11 @@ HEADER
 
 BODY
 {
-	"id": "terec@naver.com", //이메일
+	"id": "email@naver.com", //이메일
 	"password": "비밀번호",
-	"name": "김민기", //본인 실명
+	"name": "이름", //본인 실명
 	"nickname": "닉네임",
-	"image": "./profile_image/terec@naver.com.jpg" 
+	"image": "./profile_image/email@naver.com.jpg" 
 	//프로필 이미지 url,프론트엔드 인스턴스 내에 저장 or s3?, nullable
 }
 			
@@ -101,11 +101,11 @@ STATUS
 
 BODY
 {
-	"id": "terec@naver.com", //이메일
+	"id": "email@email.com", //이메일
 	"password": "비밀번호",
-	"name": "김민기", //본인 실명
+	"name": "이름", //본인 실명
 	"nickname": "닉네임",
-	"image": "./profile_image/terec@naver.com.jpg" 
+	"image": "./profile_image/email@email.com.jpg" 
 	//프로필 이미지 url,프론트엔드 인스턴스 내에 저장 or s3?, nullable
 }
 ```
@@ -125,11 +125,11 @@ HEADER
 
 BODY
 {
-	"id": "terec@naver.com", //이메일
+	"id": "email@naver.com", //이메일
 	"password": "비밀번호",
-	"name": "김민기", //본인 실명
+	"name": "이름", //본인 실명
 	"nickname": "닉네임",
-	"image": "./profile_image/terec@naver.com.jpg" 
+	"image": "./profile_image/email@naver.com.jpg" 
 	//프로필 이미지 url,프론트엔드 인스턴스 내에 저장 or s3?, nullable
 }
 		
@@ -159,7 +159,7 @@ HEADER
 
 BODY
 {
-	"id": "terec@naver.com", //이메일
+	"id": "email@naver.com", //이메일
 ```
 
 - Response
